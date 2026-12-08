@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200" preserveAspectRatio="xMidYMid slice"><defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#F6C990"/><stop offset="1" stop-color="#F3E3CB"/></linearGradient>
+  <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#FFE2B8" stop-opacity=".95"/><stop offset="1" stop-color="#FFE2B8" stop-opacity="0"/></radialGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFC98A"/><stop offset="1" stop-color="#E9853A"/></linearGradient>
+  <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#5A4C42"/><stop offset="1" stop-color="#2A2420"/></linearGradient>
+  <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></linearGradient>
+  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7"/>
+    <feColorMatrix values="0 0 0 0 .5  0 0 0 0 .45  0 0 0 0 .4  0 0 0 .09 0"/></filter>
+  <filter id="soft"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<rect width="1600" height="1200" fill="url(#sky)"/>
+<circle cx="1200" cy="300" r="380" fill="url(#sun)"/>
+<g>
+  <rect x="250" y="300" width="1100" height="620" fill="#D9CBB6"/>
+  <rect x="250" y="300" width="1100" height="620" fill="url(#shade)" opacity=".5"/>
+  <rect x="250" y="300" width="1100" height="18" fill="#BFAF98"/>
+  <text x="800.0" y="352" text-anchor="middle" font-family="Georgia,serif" font-size="30" letter-spacing="10" fill="#1E1E1E">NEIGHBOURHOOD CAFÉ</text>
+  <path d="M260,370 L1340,370 L1320,430 L280,430 Z" fill="#F2721C"/>
+  <rect x="270" y="370" width="53" height="60" fill="#F3F0E9" opacity=".9"/><rect x="376" y="370" width="53" height="60" fill="#F3F0E9" opacity=".9"/><rect x="482" y="370" width="53" height="60" fill="#F3F0E9" opacity=".9"/><rect x="588" y="370" width="53" height="60" fill="#F3F0E9" opacity=".9"/><rect x="694" y="370" width="53" height="60" fill="#F3F0E9" opacity=".9"/><rect x="800" y="370" width="53" height="60" fill="#F3F0E9" opacity=".9"/><rect x="906" y="370" width="53" height="60" fill="#F3F0E9" opacity=".9"/><rect x="1012" y="370" width="53" height="60" fill="#F3F0E9" opacity=".9"/><rect x="1118" y="370" width="53" height="60" fill="#F3F0E9" opacity=".9"/><rect x="1224" y="370" width="53" height="60" fill="#F3F0E9" opacity=".9"/>
+  <rect x="290" y="450" width="327" height="410" fill="url(#glass)" opacity="0.95"/><rect x="290" y="450" width="327" height="410" fill="none" stroke="#1E1E1E" stroke-width="6"/><line x1="453" y1="450" x2="453" y2="510" stroke="#3a2a1f" stroke-width="2"/><circle cx="453" cy="518" r="10" fill="#FFF3DC"/><circle cx="453" cy="518" r="40" fill="url(#sun)" opacity=".7"/><rect x="637" y="450" width="327" height="410" fill="url(#glass)" opacity="0.95"/><rect x="637" y="450" width="327" height="410" fill="none" stroke="#1E1E1E" stroke-width="6"/><line x1="800" y1="450" x2="800" y2="510" stroke="#3a2a1f" stroke-width="2"/><circle cx="800" cy="518" r="10" fill="#FFF3DC"/><circle cx="800" cy="518" r="40" fill="url(#sun)" opacity=".7"/><rect x="983" y="450" width="327" height="410" fill="url(#glass)" opacity="0.95"/><rect x="983" y="450" width="327" height="410" fill="none" stroke="#1E1E1E" stroke-width="6"/><line x1="1147" y1="450" x2="1147" y2="510" stroke="#3a2a1f" stroke-width="2"/><circle cx="1147" cy="518" r="10" fill="#FFF3DC"/><circle cx="1147" cy="518" r="40" fill="url(#sun)" opacity=".7"/>
+  <rect x="250" y="908" width="1100" height="12" fill="#8C7B66"/>
+</g>
+<rect x="194" y="880" width="32" height="40" fill="#C9B79C"/><ellipse cx="210" cy="860" rx="28" ry="34" fill="#4F5B3A"/><rect x="240" y="880" width="32" height="40" fill="#C9B79C"/><ellipse cx="256" cy="860" rx="28" ry="34" fill="#4F5B3A"/><rect x="1344" y="880" width="32" height="40" fill="#C9B79C"/><ellipse cx="1360" cy="860" rx="28" ry="34" fill="#4F5B3A"/><rect x="1390" y="880" width="32" height="40" fill="#C9B79C"/><ellipse cx="1406" cy="860" rx="28" ry="34" fill="#4F5B3A"/><rect x="1436" y="880" width="32" height="40" fill="#C9B79C"/><ellipse cx="1452" cy="860" rx="28" ry="34" fill="#4F5B3A"/>
+<rect y="920" width="1600" height="280" fill="#7B6A58"/>
+<g filter="url(#soft)" opacity=".25"><rect width="1600" height="1200" fill="#fff"/></g>
+<path d="M0,0 L1600,0 L1600,1200 L0,1200 Z M140,120 C500,70 1100,70 1460,120 L1520,860 C1100,800 500,800 80,860 Z" fill="#1E1E1E" fill-rule="evenodd"/>
+<path d="M0,860 C500,800 1100,800 1600,860 L1600,1200 L0,1200 Z" fill="#161616"/>
+<path d="M80,940 C500,900 1100,900 1520,940" stroke="#2c2c2c" stroke-width="8" fill="none"/>
+<circle cx="420" cy="1180" r="260" fill="none" stroke="#2a2a2a" stroke-width="40"/>
+<rect x="1080" y="900" width="110" height="140" rx="10" fill="#EDE5D6"/><rect x="1080" y="900" width="110" height="30" fill="#F2721C"/>
+<rect x="1090" y="880" width="90" height="26" rx="6" fill="#2b2b2b"/>
+<rect width="1600" height="1200" filter="url(#grain)"/><g font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#fff" opacity=".55"><text x="1572" y="1174" text-anchor="end" letter-spacing="3">PLACEHOLDER · VIEW FROM THE CAR</text></g></svg>

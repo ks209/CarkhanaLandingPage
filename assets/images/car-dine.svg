@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" width="1600" height="1100" preserveAspectRatio="xMidYMid slice"><defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#E7A66C"/><stop offset="1" stop-color="#F0D4B0"/></linearGradient>
+  <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#FFE2B8" stop-opacity=".95"/><stop offset="1" stop-color="#FFE2B8" stop-opacity="0"/></radialGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFC98A"/><stop offset="1" stop-color="#E9853A"/></linearGradient>
+  <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#5A4C42"/><stop offset="1" stop-color="#2A2420"/></linearGradient>
+  <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></linearGradient>
+  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="13"/>
+    <feColorMatrix values="0 0 0 0 .5  0 0 0 0 .45  0 0 0 0 .4  0 0 0 .09 0"/></filter>
+  <filter id="soft"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<rect width="1600" height="1100" fill="url(#sky)"/>
+<circle cx="1350" cy="380" r="420" fill="url(#sun)"/>
+<g>
+  <rect x="900" y="280" width="700" height="520" fill="#D9CBB6"/>
+  <rect x="900" y="280" width="700" height="520" fill="url(#shade)" opacity=".5"/>
+  <rect x="900" y="280" width="700" height="18" fill="#BFAF98"/>
+  <text x="1250.0" y="332" text-anchor="middle" font-family="Georgia,serif" font-size="30" letter-spacing="10" fill="#1E1E1E">CAFÉ</text>
+  <path d="M910,350 L1590,350 L1570,410 L930,410 Z" fill="#F2721C"/>
+  <rect x="920" y="350" width="33" height="60" fill="#F3F0E9" opacity=".9"/><rect x="986" y="350" width="33" height="60" fill="#F3F0E9" opacity=".9"/><rect x="1052" y="350" width="33" height="60" fill="#F3F0E9" opacity=".9"/><rect x="1118" y="350" width="33" height="60" fill="#F3F0E9" opacity=".9"/><rect x="1184" y="350" width="33" height="60" fill="#F3F0E9" opacity=".9"/><rect x="1250" y="350" width="33" height="60" fill="#F3F0E9" opacity=".9"/><rect x="1316" y="350" width="33" height="60" fill="#F3F0E9" opacity=".9"/><rect x="1382" y="350" width="33" height="60" fill="#F3F0E9" opacity=".9"/><rect x="1448" y="350" width="33" height="60" fill="#F3F0E9" opacity=".9"/><rect x="1514" y="350" width="33" height="60" fill="#F3F0E9" opacity=".9"/>
+  <rect x="940" y="430" width="193" height="310" fill="url(#glass)" opacity="0.95"/><rect x="940" y="430" width="193" height="310" fill="none" stroke="#1E1E1E" stroke-width="6"/><line x1="1037" y1="430" x2="1037" y2="490" stroke="#3a2a1f" stroke-width="2"/><circle cx="1037" cy="498" r="10" fill="#FFF3DC"/><circle cx="1037" cy="498" r="40" fill="url(#sun)" opacity=".7"/><rect x="1153" y="430" width="193" height="310" fill="url(#glass)" opacity="0.95"/><rect x="1153" y="430" width="193" height="310" fill="none" stroke="#1E1E1E" stroke-width="6"/><line x1="1250" y1="430" x2="1250" y2="490" stroke="#3a2a1f" stroke-width="2"/><circle cx="1250" cy="498" r="10" fill="#FFF3DC"/><circle cx="1250" cy="498" r="40" fill="url(#sun)" opacity=".7"/><rect x="1367" y="430" width="193" height="310" fill="url(#glass)" opacity="0.95"/><rect x="1367" y="430" width="193" height="310" fill="none" stroke="#1E1E1E" stroke-width="6"/><line x1="1463" y1="430" x2="1463" y2="490" stroke="#3a2a1f" stroke-width="2"/><circle cx="1463" cy="498" r="10" fill="#FFF3DC"/><circle cx="1463" cy="498" r="40" fill="url(#sun)" opacity=".7"/>
+  <rect x="900" y="788" width="700" height="12" fill="#8C7B66"/>
+</g>
+<rect y="800" width="1600" height="300" fill="url(#road)"/>
+<g transform="translate(80,980) scale(1.75)">
+  <ellipse cx="300" cy="4" rx="330" ry="16" fill="#000" opacity=".35"/>
+  <path d="M-20,-40 C-22,-80 -10,-110 30,-118 L150,-128 C200,-190 260,-212 340,-212 C420,-212 470,-196 520,-140 L590,-124 C625,-116 640,-92 640,-62 L640,-40 C640,-26 630,-18 616,-18 L-6,-18 C-16,-18 -20,-28 -20,-40 Z" fill="#5C3A26"/>
+  <path d="M175,-132 C215,-180 265,-198 335,-198 C400,-198 445,-186 488,-138 Z" fill="#FFD9A6"/>
+  <circle cx="265" cy="-158" r="17" fill="#3A2418"/><path d="M238,-132 C240,-150 290,-150 292,-132 Z" fill="#3A2418"/>
+  <circle cx="400" cy="-160" r="17" fill="#2A1A12"/><path d="M372,-132 C374,-152 426,-152 428,-132 Z" fill="#2A1A12"/>
+  <rect x="318" y="-150" width="22" height="18" rx="3" fill="#F2721C"/>
+  <path d="M330,-198 L330,-132" stroke="#5C3A26" stroke-width="8"/>
+  <rect x="600" y="-100" width="34" height="10" rx="5" fill="#FFE7C2"/>
+  <g fill="#141414"><circle cx="110" cy="-30" r="52"/><circle cx="500" cy="-30" r="52"/></g>
+  <g fill="#6B6B6B"><circle cx="110" cy="-30" r="26"/><circle cx="500" cy="-30" r="26"/></g>
+</g>
+<path d="M0,0 L1600,0 L1600,1100 L0,1100 Z" fill="url(#shade)" opacity=".5"/>
+<rect width="1600" height="1100" filter="url(#grain)"/><g font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#fff" opacity=".55"><text x="1572" y="1074" text-anchor="end" letter-spacing="3">PLACEHOLDER · CAR DINE</text></g></svg>

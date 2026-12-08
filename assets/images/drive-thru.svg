@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" width="1600" height="1100" preserveAspectRatio="xMidYMid slice"><defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#F6C990"/><stop offset="1" stop-color="#F3E3CB"/></linearGradient>
+  <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#FFE2B8" stop-opacity=".95"/><stop offset="1" stop-color="#FFE2B8" stop-opacity="0"/></radialGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFC98A"/><stop offset="1" stop-color="#E9853A"/></linearGradient>
+  <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#5A4C42"/><stop offset="1" stop-color="#2A2420"/></linearGradient>
+  <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></linearGradient>
+  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="9"/>
+    <feColorMatrix values="0 0 0 0 .5  0 0 0 0 .45  0 0 0 0 .4  0 0 0 .09 0"/></filter>
+  <filter id="soft"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<rect width="1600" height="1100" fill="url(#sky)"/>
+<circle cx="200" cy="260" r="360" fill="url(#sun)"/>
+<rect x="700" y="180" width="900" height="640" fill="#E4D7C3"/>
+<rect x="700" y="180" width="900" height="30" fill="#CBB99F"/>
+<rect x="760" y="300" width="300" height="300" fill="url(#glass)"/><rect x="760" y="300" width="300" height="300" fill="none" stroke="#1E1E1E" stroke-width="10"/>
+<rect x="740" y="600" width="340" height="20" fill="#8C7B66"/>
+<text x="910" y="270" text-anchor="middle" font-family="Helvetica,Arial" font-weight="700" font-size="34" letter-spacing="8" fill="#1E1E1E">ORDER PICKUP</text>
+<rect x="1140" y="300" width="400" height="460" fill="#D3C3AB"/>
+<path d="M1180,300 L1500,300 L1480,360 L1200,360 Z" fill="#F2721C"/>
+<rect y="820" width="1600" height="280" fill="url(#road)"/>
+<path d="M0,900 L1600,900" stroke="#F2721C" stroke-width="4" stroke-dasharray="30 30" opacity=".8"/>
+<g transform="translate(120,1000) scale(1.15,1.15)">
+  <ellipse cx="300" cy="4" rx="330" ry="16" fill="#000" opacity=".35"/>
+  <path d="M-20,-40 C-22,-80 -10,-110 30,-118 L150,-128 C200,-190 260,-212 340,-212 C420,-212 470,-196 520,-140 L590,-124 C625,-116 640,-92 640,-62 L640,-40 C640,-26 630,-18 616,-18 L-6,-18 C-16,-18 -20,-28 -20,-40 Z" fill="#3A3F44"/>
+  <path d="M175,-132 C215,-180 265,-198 335,-198 C400,-198 445,-186 488,-138 Z" fill="#3E4A52" opacity=".92"/>
+  <path d="M330,-198 L330,-132" stroke="#3A3F44" stroke-width="10"/>
+  <path d="M-10,-70 L620,-78" stroke="#fff" stroke-opacity=".08" stroke-width="3"/>
+  <rect x="600" y="-100" width="34" height="10" rx="5" fill="#FFE7C2" opacity=".9"/>
+  <rect x="-18" y="-98" width="22" height="9" rx="4" fill="#C2361C"/>
+  <g fill="#141414"><circle cx="110" cy="-30" r="52"/><circle cx="500" cy="-30" r="52"/></g>
+  <g fill="#6B6B6B"><circle cx="110" cy="-30" r="26"/><circle cx="500" cy="-30" r="26"/></g>
+</g>
+<rect x="880" y="560" width="70" height="60" rx="4" fill="#F1E6D2"/><rect x="900" y="548" width="30" height="16" rx="4" fill="#F1E6D2" stroke="#B9A88F"/>
+<rect x="900" y="575" width="30" height="16" fill="#F2721C"/>
+<rect width="1600" height="1100" filter="url(#grain)"/><g font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#fff" opacity=".55"><text x="1572" y="1074" text-anchor="end" letter-spacing="3">PLACEHOLDER · VIRTUAL DRIVE-THRU</text></g></svg>
